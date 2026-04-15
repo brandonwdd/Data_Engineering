@@ -1,0 +1,23 @@
+{
+  "run_at": "2026-04-15T04:20:24.473439+00:00",
+  "status": "success",
+  "duration_seconds": 266.897,
+  "counts": {
+    "ratings_raw": 17337458,
+    "ratings_clean": 17337458,
+    "movies_raw": 17770,
+    "movies_clean": 17770,
+    "top_movies": 1350,
+    "user_activity": 143458,
+    "duplicate_removed": 0
+  },
+  "quality_checks": {
+    "rating_range_enforced": true,
+    "null_rating_ratio_ok": true,
+    "clean_to_raw_ratio_ok": true
+  },
+  "quality_metrics": {
+    "raw_null_rating_ratio": 0.0,
+    "clean_to_raw_ratio": 1.0
+  }
+}

@@ -1,0 +1,10 @@
+services:
+  netflix-etl:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: netflix-etl
+    volumes:
+      - ./:/app
+    working_dir: /app
+    command: python src/orchestration/run_pipeline.py --config configs/pipeline.yaml

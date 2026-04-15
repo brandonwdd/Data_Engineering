@@ -1,0 +1,5 @@
+pyspark==3.5.1
+duckdb==1.1.0
+pandas==2.2.3
+PyYAML==6.0.2
+pytest==8.3.3

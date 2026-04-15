@@ -1,0 +1,15 @@
+app_name: netflix_batch_pipeline
+paths:
+  ratings_csv: data/raw/Netflix_Dataset_Rating.csv
+  movies_csv: data/raw/Netflix_Dataset_Movie.csv
+  bronze_dir: data/bronze
+  silver_dir: data/silver
+  gold_dir: data/gold
+  duckdb_path: data/gold/netflix_analytics.duckdb
+quality:
+  rating_min: 1
+  rating_max: 5
+  max_null_rating_ratio: 0.01
+  min_clean_to_raw_ratio: 0.90
+performance:
+  max_pipeline_runtime_seconds: 600

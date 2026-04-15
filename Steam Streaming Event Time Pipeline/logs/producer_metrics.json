@@ -1,0 +1,5 @@
+{
+  "events_sent": 200000,
+  "late_event_ratio_target": 0.05,
+  "duration_seconds": 103.296
+}

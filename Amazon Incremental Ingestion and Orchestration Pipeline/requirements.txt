@@ -1,0 +1,6 @@
+# Pipeline + tests (Python 3.11–3.13; use wheels on Windows — avoid pyarrow<18 on 3.13).
+pandas==2.2.3
+pyarrow==19.0.1
+duckdb>=1.2.0,<2
+PyYAML==6.0.2
+pytest==8.3.3

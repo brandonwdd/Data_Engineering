@@ -1,0 +1,13 @@
+{
+  "latest_run_id": 4,
+  "previous_run_id": 3,
+  "latest_status": "success",
+  "latest_incremental_rows": 0,
+  "latest_fact_rows": 568454,
+  "previous_fact_rows": 568454,
+  "latest_incremental_zero": true,
+  "watermark_present": true,
+  "watermark_value": 568454,
+  "no_duplicate_fact_growth": true,
+  "idempotent_rerun_verified": true
+}

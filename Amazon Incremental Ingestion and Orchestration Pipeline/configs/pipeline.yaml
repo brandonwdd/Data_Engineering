@@ -1,0 +1,20 @@
+app_name: amazon_data_platform
+paths:
+  reviews_csv: data/raw/Reviews.csv
+  bronze_path: data/bronze/reviews_incremental.parquet
+  silver_path: data/silver/reviews_clean.parquet
+  gold_path: data/gold/fact_reviews.parquet
+  metadata_db: data/gold/metadata.duckdb
+quality:
+  score_min: 1
+  score_max: 5
+  warning:
+    min_clean_ratio: 0.95
+    max_null_time_ratio: 0.05
+incremental:
+  watermark_column: Id
+  chunk_size: 100000
+alerts:
+  enable_webhook: false
+  webhook_url: ""
+  alert_log_path: logs/alerts.jsonl

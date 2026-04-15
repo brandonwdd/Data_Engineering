@@ -1,0 +1,10 @@
+{
+  "project": "steam",
+  "producer_metrics": {
+    "events_sent": 200000,
+    "late_event_ratio_target": 0.05,
+    "duration_seconds": 103.296
+  },
+  "stream_metrics": {},
+  "notes": "Run make produce and stream job before validate for full metrics."
+}

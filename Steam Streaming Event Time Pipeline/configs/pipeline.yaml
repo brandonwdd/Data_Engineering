@@ -1,0 +1,15 @@
+app_name: steam_stream_pipeline
+paths:
+  dataset_csv: data/raw/dataset.csv
+  output_dir: data/gold/stream_metrics
+  checkpoint_dir: checkpoints/steam
+  run_metrics_path: logs/stream_run_metrics.json
+kafka:
+  bootstrap_servers: kafka:9092
+  topic: steam_events
+producer:
+  max_events: 200000
+  late_event_ratio: 0.05
+stream:
+  watermark: 10 minutes
+  window: 5 minutes

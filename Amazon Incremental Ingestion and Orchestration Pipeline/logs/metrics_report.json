@@ -1,0 +1,57 @@
+{
+  "project": "amazon",
+  "latest_run": {
+    "run_id": 4,
+    "status": "success",
+    "input_rows": 568454,
+    "incremental_rows": 0,
+    "clean_rows": 568454,
+    "fact_rows": 568454,
+    "quality_passed": true,
+    "duration_seconds": 7.942711599999711
+  },
+  "quality_checks": [
+    {
+      "check_name": "clean_ratio_warning",
+      "severity": "warning",
+      "status": true,
+      "failed_count": 0,
+      "message": "clean ratio=1.0000, threshold=0.95"
+    },
+    {
+      "check_name": "null_time_ratio_warning",
+      "severity": "warning",
+      "status": true,
+      "failed_count": 0,
+      "message": "null time ratio=0.0000, threshold=0.05"
+    },
+    {
+      "check_name": "product_id_not_null",
+      "severity": "blocking",
+      "status": true,
+      "failed_count": 0,
+      "message": "product_id must not be null"
+    },
+    {
+      "check_name": "review_id_unique",
+      "severity": "blocking",
+      "status": true,
+      "failed_count": 0,
+      "message": "review_id must be unique"
+    },
+    {
+      "check_name": "score_range",
+      "severity": "blocking",
+      "status": true,
+      "failed_count": 0,
+      "message": "score must be between 1 and 5"
+    },
+    {
+      "check_name": "user_id_not_null",
+      "severity": "blocking",
+      "status": true,
+      "failed_count": 0,
+      "message": "user_id must not be null"
+    }
+  ]
+}

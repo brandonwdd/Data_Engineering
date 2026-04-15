@@ -1,0 +1,36 @@
+# Bytecode & test caches (do not commit)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging / local build
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Secrets / local overrides
+.env
+.env.*
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Raw source datasets (local only)
+data/raw/
+
+# Large local data artifacts
+data/
+*.parquet
+*.duckdb
+*.crc
+

@@ -1,0 +1,15 @@
+{
+  "project": "netflix",
+  "latest_run": {
+    "run_id": 2,
+    "status": "success",
+    "ratings_raw": 17337458,
+    "ratings_clean": 17337458,
+    "duplicate_removed": 0,
+    "duration_seconds": 266.4941966749998
+  },
+  "gold_tables": {
+    "top_movies_rows": 1350,
+    "user_activity_rows": 143458
+  }
+}
